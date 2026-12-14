@@ -1,0 +1,145 @@
+repo,used_name,score,scorecard_date,missing_reason,note,used_by
+AbstractUmbra/audioop,abstractumbra/audioop,,,not in scorecard api (404),,audioop-lts
+agronholm/anyio,agronholm/anyio,5.4,2026-11-30,,,anyio
+Aider-AI/aider,aider-ai/aider,,,not in scorecard api (404),,project:aider
+aio-libs/aiohappyeyeballs,aio-libs/aiohappyeyeballs,,,not in scorecard api (404),,aiohappyeyeballs
+aio-libs/aiohttp,aio-libs/aiohttp,6.7,2026-11-30,,,aiohttp
+aio-libs/aiosignal,aio-libs/aiosignal,6.4,2026-11-30,,,aiosignal
+aio-libs/frozenlist,aio-libs/frozenlist,6.7,2026-11-30,,,frozenlist
+aio-libs/multidict,aio-libs/multidict,6.6,2026-11-30,,,multidict
+aio-libs/propcache,aio-libs/propcache,,,not in scorecard api (404),,propcache
+aio-libs/yarl,aio-libs/yarl,6.8,2026-11-30,,,yarl
+annotated-types/annotated-types,annotated-types/annotated-types,5.2,2026-11-30,,,annotated-types
+asweigart/pyperclip,asweigart/pyperclip,2.6,2026-11-30,,,pyperclip
+bastibe/python-soundfile,bastibe/python-soundfile,4,2026-11-30,,,soundfile
+bear/parsedatetime,bear/parsedatetime,2.1,2026-11-30,,,parsedatetime
+benjaminp/six,benjaminp/six,3.7,2026-11-30,,,six
+BerriAI/litellm,BerriAI/litellm,5.7,2026-12-13,,,litellm
+bw2/ConfigArgParse,bw2/ConfigArgParse,6.6,2026-11-30,,,configargparse
+certifi/python-certifi,certifi/python-certifi,,,not in scorecard api (404),,certifi
+click-contrib/click-default-group,click-contrib/click-default-group,,,not in scorecard api (404),,click-default-group
+cpburnz/python-pathspec,cpburnz/python-pathspec,,,not in scorecard api (404),,pathspec
+crate-py/rpds,crate-py/rpds,,,not in scorecard api (404),,rpds-py
+darrenburns/posting,darrenburns/posting,,,not in scorecard api (404),,project:posting
+dateutil/dateutil,dateutil/dateutil,6.6,2026-12-07,,,python-dateutil
+derekstride/tree-sitter-sql,derekstride/tree-sitter-sql,,,not in scorecard api (404),,tree-sitter-sql
+diff-match-patch-python/diff-match-patch,diff-match-patch-python/diff-match-patch,3.8,2026-12-07,,,diff-match-patch
+django/asgiref,django/asgiref,4.5,2026-11-30,,,asgiref
+dpranke/pyjson5,dpranke/pyjson5,6.7,2026-12-07,,,json5
+eliben/pycparser,eliben/pycparser,6.2,2026-11-30,,,pycparser
+encode/httpcore,encode/httpcore,4.7,2026-11-30,,,httpcore
+encode/httpx,encode/httpx,5.6,2026-11-30,,,httpx
+enthought/pywin32-ctypes,enthought/pywin32-ctypes,3,2026-11-30,,,pywin32-ctypes
+executablebooks/markdown-it-py,executablebooks/markdown-it-py,6.7,2026-11-30,,,markdown-it-py
+executablebooks/mdit-py-plugins,executablebooks/mdit-py-plugins,6.6,2026-11-30,,,mdit-py-plugins
+executablebooks/mdurl,executablebooks/mdurl,3.4,2026-11-30,,,mdurl
+facelessuser/soupsieve,facelessuser/soupsieve,5.9,2026-11-30,,,soupsieve
+fastapi/annotated-doc,fastapi/annotated-doc,,,not in scorecard api (404),,annotated-doc
+fastapi/fastapi,tiangolo/fastapi,6.9,2026-11-30,,score from old name tiangolo/fastapi which github sends to fastapi/fastapi,fastapi
+fastapi/typer,tiangolo/typer,6.9,2026-11-30,,score from old name tiangolo/typer which github sends to fastapi/typer,typer
+fsspec/filesystem_spec,fsspec/filesystem_spec,6.8,2026-11-30,,,fsspec
+giampaolo/psutil,giampaolo/psutil,5.2,2026-11-30,,,psutil
+gitpython-developers/gitdb,gitpython-developers/gitdb,5.8,2026-11-30,,,gitdb
+gitpython-developers/GitPython,gitpython-developers/GitPython,8.1,2026-11-30,,,gitpython
+gitpython-developers/smmap,gitpython-developers/smmap,5,2026-11-30,,,smmap
+google/brotli,google/brotli,8,2026-12-07,,,brotli
+grantjenks/python-diskcache,grantjenks/python-diskcache,3.3,2026-11-30,,,diskcache
+huggingface/huggingface_hub,huggingface/huggingface_hub,7.1,2026-11-30,,,huggingface-hub
+huggingface/tokenizers,huggingface/tokenizers,5.6,2026-11-23,,,tokenizers
+huggingface/xet-core,huggingface/xet-core,,,not in scorecard api (404),,hf-xet
+ijl/orjson,ijl/orjson,4.1,2026-11-30,,,orjson
+jaraco/backports.tarfile,jaraco/backports.tarfile,,,not in scorecard api (404),,backports-tarfile
+jaraco/jaraco.classes,jaraco/jaraco.classes,4.5,2026-11-16,,,jaraco-classes
+jaraco/jaraco.context,jaraco/jaraco.context,4.7,2026-11-16,,,jaraco-context
+jaraco/jaraco.functools,jaraco/jaraco.functools,4.7,2026-11-16,,,jaraco-functools
+jaraco/keyring,jaraco/keyring,4.9,2026-11-30,,,keyring
+jaraco/zipp,jaraco/zipp,5.7,2026-11-16,,,zipp
+jawah/charset_normalizer,jawah/charset_normalizer,9,2026-12-08,,,charset-normalizer
+JessicaTegner/pypandoc,jessicategner/pypandoc,,,not in scorecard api (404),,pypandoc
+jquast/wcwidth,jquast/wcwidth,5.2,2026-11-23,,,wcwidth
+jrnl-org/jrnl,jrnl-org/jrnl,4,2026-11-23,,,project:jrnl
+kjd/idna,kjd/idna,8.7,2026-12-10,,,idna
+Kludex/starlette,encode/starlette,7.3,2026-11-30,,score from old name encode/starlette which github sends to Kludex/starlette,starlette
+litl/backoff,litl/backoff,3.4,2026-11-30,,,backoff
+mike-oakley/openapi-pydantic,mike-oakley/openapi-pydantic,,,not in scorecard api (404),,openapi-pydantic
+mitya57/secretstorage,mitya57/secretstorage,4.1,2026-11-30,,,secretstorage
+mixpanel/mixpanel-python,mixpanel/mixpanel-python,6.1,2026-11-30,,,mixpanel
+more-itertools/more-itertools,more-itertools/more-itertools,5.2,2026-11-16,,,more-itertools
+mrabarnett/mrab-regex,mrabarnett/mrab-regex,4.9,2026-11-16,,,regex
+networkx/networkx,networkx/networkx,7.2,2026-11-23,,,networkx
+numpy/numpy,numpy/numpy,8.8,2026-12-14,,,numpy
+openai/openai-python,openai/openai-python,7.9,2026-11-23,,,openai
+openai/tiktoken,openai/tiktoken,4.1,2026-11-23,,,tiktoken
+pallets/click,pallets/click,,,not in scorecard api (404),,click
+pallets/jinja,pallets/jinja,,,not in scorecard api (404),,jinja2
+pallets/markupsafe,pallets/markupsafe,7.3,2026-11-30,,,markupsafe
+paul-gauthier/grep-ast,aider-ai/grep-ast,,,not in scorecard api (404),,grep-ast
+petamas/oslex,petamas/oslex,,,not in scorecard api (404),,oslex
+pexpect/pexpect,pexpect/pexpect,3.4,2026-11-30,,,pexpect
+pexpect/ptyprocess,pexpect/ptyprocess,3.4,2026-11-30,,,ptyprocess
+posthog/posthog-python,posthog/posthog-python,7.4,2026-11-16,,,posthog
+prompt-toolkit/python-prompt-toolkit,prompt-toolkit/python-prompt-toolkit,4.7,2026-11-23,,,prompt-toolkit
+psf/requests,psf/requests,7.7,2026-11-30,,,requests
+pyca/cryptography,pyca/cryptography,8.5,2026-11-23,,,cryptography
+pycqa/flake8,pycqa/flake8,5.2,2022-08-15,,,flake8
+pycqa/mccabe,pycqa/mccabe,5.6,2022-08-15,,,mccabe
+PyCQA/pyflakes,PyCQA/pyflakes,4.2,2026-11-30,,,pyflakes
+pydantic/jiter,pydantic/jiter,,,not in scorecard api (404),,jiter
+pydantic/pydantic,pydantic/pydantic,6.8,2026-11-30,,,project:pydantic pydantic pydantic-core
+pydantic/pydantic-settings,pydantic/pydantic-settings,,,not in scorecard api (404),,pydantic-settings
+pydantic/typing-inspection,pydantic/typing-inspection,,,not in scorecard api (404),,typing-inspection
+pygments/pygments,pygments/pygments,5.2,2026-11-30,,,pygments
+pypa/packaging,pypa/packaging,8.8,2026-11-09,,,packaging
+python-attrs/attrs,python-attrs/attrs,8.4,2026-11-23,,,attrs
+python-cffi/cffi,python-cffi/cffi,5,2026-11-23,,,cffi
+python-distro/distro,python-distro/distro,4,2026-11-30,,,distro
+python-hyper/brotlicffi,python-hyper/brotlicffi,5.4,2026-11-30,,,brotlicffi
+python-hyper/h11,python-hyper/h11,4.4,2026-11-30,,,h11
+python-jsonschema/jsonschema,python-jsonschema/jsonschema,7.7,2026-11-23,,,jsonschema
+python-jsonschema/jsonschema-specifications,python-jsonschema/jsonschema-specifications,4.9,2026-11-23,,,jsonschema-specifications
+python-jsonschema/referencing,python-jsonschema/referencing,7.4,2026-11-23,,,referencing
+python-pillow/Pillow,python-pillow/Pillow,6.9,2026-11-30,,,pillow
+python-trio/sniffio,python-trio/sniffio,4,2026-11-09,,,sniffio
+python/importlib_metadata,python/importlib_metadata,5.5,2026-11-16,,,importlib-metadata
+python/importlib_resources,python/importlib_resources,5,2026-11-23,,,importlib-resources
+python/typing_extensions,python/typing_extensions,8.7,2026-11-23,,,typing-extensions
+python/tzdata,python/tzdata,6.9,2026-11-23,,,tzdata
+regebro/tzlocal,regebro/tzlocal,3.3,2026-11-30,,,tzlocal
+samuelcolvin/watchfiles,samuelcolvin/watchfiles,6.1,2026-11-16,,,watchfiles
+sarugaku/shellingham,sarugaku/shellingham,3.3,2026-11-23,,,shellingham
+scipy/scipy,scipy/scipy,7,2026-11-30,,,scipy
+sethmlarson/socksio,sethmlarson/socksio,5.3,2026-11-16,,,socksio
+smoofra/mslex,smoofra/mslex,2.4,2026-11-23,,,mslex
+spatialaudio/python-sounddevice,spatialaudio/python-sounddevice,3.9,2026-11-30,,,sounddevice
+srstevenson/xdg-base-dirs,srstevenson/xdg-base-dirs,,,not in scorecard api (404),,xdg-base-dirs
+tartley/colorama,tartley/colorama,4.1,2026-11-30,,,colorama
+Textualize/rich,Textualize/rich,6.4,2026-11-30,,,rich
+Textualize/textual,Textualize/textual,4.2,2026-11-30,,,project:textual textual
+thedrow/fastuuid,thedrow/fastuuid,3.8,2026-11-09,,,fastuuid
+theskumar/python-dotenv,theskumar/python-dotenv,6.5,2026-11-30,,,python-dotenv
+tox-dev/filelock,tox-dev/filelock,8.7,2026-12-13,,,filelock
+tox-dev/platformdirs,tox-dev/platformdirs,8.2,2026-12-13,,,platformdirs
+tqdm/shtab,tqdm/shtab,,,not in scorecard api (404),,shtab
+tqdm/tqdm,tqdm/tqdm,5.9,2026-12-07,,,tqdm
+tree-sitter-grammars/tree-sitter-markdown,tree-sitter-grammars/tree-sitter-markdown,,,not in scorecard api (404),,tree-sitter-markdown
+tree-sitter-grammars/tree-sitter-toml,tree-sitter-grammars/tree-sitter-toml,,,not in scorecard api (404),,tree-sitter-toml
+tree-sitter-grammars/tree-sitter-yaml,tree-sitter-grammars/tree-sitter-yaml,,,not in scorecard api (404),,tree-sitter-yaml
+tree-sitter/py-tree-sitter,tree-sitter/py-tree-sitter,4.6,2026-12-07,,,tree-sitter
+tree-sitter/tree-sitter-bash,tree-sitter/tree-sitter-bash,3.1,2026-12-07,,,tree-sitter-bash
+tree-sitter/tree-sitter-c-sharp,tree-sitter/tree-sitter-c-sharp,4.1,2026-12-07,,,tree-sitter-c-sharp
+tree-sitter/tree-sitter-css,tree-sitter/tree-sitter-css,,,not in scorecard api (404),,tree-sitter-css
+tree-sitter/tree-sitter-embedded-template,tree-sitter/tree-sitter-embedded-template,2.7,2026-12-07,,,tree-sitter-embedded-template
+tree-sitter/tree-sitter-go,tree-sitter/tree-sitter-go,3.1,2026-12-07,,,tree-sitter-go
+tree-sitter/tree-sitter-html,tree-sitter/tree-sitter-html,,,not in scorecard api (404),,tree-sitter-html
+tree-sitter/tree-sitter-java,tree-sitter/tree-sitter-java,3.1,2026-12-07,,,tree-sitter-java
+tree-sitter/tree-sitter-javascript,tree-sitter/tree-sitter-javascript,3.1,2026-12-07,,,tree-sitter-javascript
+tree-sitter/tree-sitter-json,tree-sitter/tree-sitter-json,,,not in scorecard api (404),,tree-sitter-json
+tree-sitter/tree-sitter-python,tree-sitter/tree-sitter-python,3.3,2026-12-07,,,tree-sitter-python
+tree-sitter/tree-sitter-regex,tree-sitter/tree-sitter-regex,3.2,2026-12-07,,,tree-sitter-regex
+tree-sitter/tree-sitter-rust,tree-sitter/tree-sitter-rust,3.5,2026-12-07,,,tree-sitter-rust
+tree-sitter/tree-sitter-xml,tree-sitter/tree-sitter-xml,,,repo not found on github,,tree-sitter-xml
+tsutsu3/linkify-it-py,tsutsu3/linkify-it-py,6.1,2026-11-16,,,linkify-it-py
+tsutsu3/uc.micro-py,tsutsu3/uc.micro-py,4.7,2026-11-16,,,uc-micro-py
+urllib3/urllib3,urllib3/urllib3,8.7,2026-12-13,,,urllib3
+xberg-io/tree-sitter-language-pack,xberg-io/tree-sitter-language-pack,,,not in scorecard api (404),,tree-sitter-language-pack
+yaml/pyyaml,yaml/pyyaml,5.1,2026-11-16,,,pyyaml
