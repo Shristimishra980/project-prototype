@@ -1,6 +1,6 @@
 Hidden dependency risk in five Python projects
 
-This is a small prototype for the OpenSSF BEAR mentorship. It asks one question. How much risk sits in the packages a project depends on, and not in its own code?
+This is a small prototype for the OpenSSF BEAR mentorship. It looks at three questions from the project plan. Which Scorecard checks fail most often? How often do projects depend on weak or vulnerable packages? Do many projects share the same weak packages? Most of the work is on the second question.
 
 What I did
 
@@ -45,6 +45,34 @@ pyperclip has a score of 2.6 and six has a score of 3.7. Each of them is in 2 pr
 
 The full list is in results/shared.csv.
 
+Common security gaps
+
+I also looked at which Scorecard checks fail most often. I used the 112 repos that have a Scorecard score. I call a check failed if its score is below 5. A score of minus 1 means Scorecard could not run the check, so I left those out.
+
+    Check                Repos with result  Below 5  Share
+    CII-Best-Practices   112                105      94%
+    Branch-Protection    70                 57       81%
+    SAST                 107                80       75%
+    Pinned-Dependencies  107                79       74%
+    Signed-Releases      32                 23       72%
+    Fuzzing              112                67       60%
+    Token-Permissions    106                61       58%
+    Security-Policy      112                62       55%
+    Code-Review          111                58       52%
+    Maintained           112                43       38%
+
+Almost no repo has the OpenSSF Best Practices badge. Most repos do not protect their main branch, do not run a code scanning tool, and do not pin the versions of their build tools. About half do not review every change before it is merged. 43 repos, more than 1 in 3, show little recent activity.
+
+Scorecard could not run some checks on many repos. Branch-Protection gave no result for 42 repos and Signed-Releases for 80. So these two shares come from fewer repos.
+
+Four checks, CI-Tests, Contributors, Dependency-Update-Tool and Vulnerabilities, appear for only 8 to 10 repos. 102 repos come from the weekly Scorecard scan, which has 14 checks and the same date for all of them. The other repos have 15 or 18 checks and newer dates, so they most likely run Scorecard themselves. I did not use these four checks, because there is too little data. The full table is in results/checks.csv.
+
+This study only covers Python packages. So it cannot say whether these gaps differ between ecosystems.
+
+Well scored projects
+
+Only pydantic has a project score of 5 or more in my sample. textual scores 4.2, jrnl scores 4, and posting and aider have no score. So my sample cannot fully answer how often well scored projects depend on weak packages. It does show that a project score alone does not show the risk in its dependencies. posting and aider have no score at all, but 23 and 43 of their dependencies are risky. To answer the question fully, I would add more well scored projects.
+
 Missing data
 
 I did not treat missing data as safe or as zero. I counted it on its own.
@@ -73,6 +101,10 @@ pydantic-core lives inside the pydantic repo, so I treated it as part of pydanti
 
 I collected the data on 14 December 2026. The Scorecard results are from late November 2026.
 
+The scores come from two kinds of scans. Most repos have 14 checks and a few have 18. So their total scores are not fully comparable.
+
+I did not separate direct dependencies from the dependencies of dependencies. I counted every runtime package in the lockfile.
+
 Fair reporting
 
 A high count does not mean a project team is careless. It mostly shows how many dependencies a project has and how old its pinned versions are.
@@ -80,6 +112,20 @@ A high count does not mean a project team is careless. It mostly shows how many 
 I removed dev and test tools before counting. textual has 111 packages in its lockfile, but only 9 are runtime. Counting all of them would make textual look much worse than it is.
 
 I show missing data next to every result, so the reader can see what was not checked.
+
+Next steps
+
+Add more projects with a good Scorecard score, and use Criticality Score to pick them.
+
+Add projects from another ecosystem, such as npm, to compare security gaps.
+
+Run Scorecard myself on the repos that the API does not cover.
+
+Load the data into GUAC, as the project plan suggests.
+
+Split direct dependencies from the dependencies of dependencies.
+
+Count packages that only install on one system only for that system.
 
 How to run
 
@@ -97,4 +143,4 @@ OSV, PyPI and Scorecard do not need a token. The scorecard script uses gh to che
 
 Files
 
-projects.csv has the five projects and the commit I used. The runtime folder has the runtime package lists. The sbom folder has the SBOM files. The osv folder has the osv-scanner results. The data folder has the repos, the scores and the joined table. The results folder has summary.csv and shared.csv.
+projects.csv has the five projects and the commit I used. The runtime folder has the runtime package lists. The sbom folder has the SBOM files. The osv folder has the osv-scanner results. The data folder has the repos, the scores and the joined table. The results folder has summary.csv, shared.csv and checks.csv.
