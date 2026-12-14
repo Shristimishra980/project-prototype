@@ -1,0 +1,6 @@
+project,repo,type,lockfile,lock_format,commit
+pydantic,pydantic/pydantic,library,uv.lock,uv,2047a53f85db5cbbec846dbfa45e66b675a512e3
+textual,Textualize/textual,library,poetry.lock,poetry 2.1,5e5b7ef58b8c5572c13a3ff9027d756623661495
+posting,darrenburns/posting,app,uv.lock,uv,0ce7d887c90a02c24562bc9650add5037e393029
+jrnl,jrnl-org/jrnl,app,poetry.lock,poetry 2.1,90de4948d79a4fca8c7238dd2487b599f458c903
+aider,Aider-AI/aider,app,requirements.txt,uv pip compile,5dc9490bb35f9729ef2c95d00a19ccd30c26339c
