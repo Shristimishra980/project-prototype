@@ -138,6 +138,7 @@ You need Python 3.11 or newer, uv, syft, osv-scanner and the gh CLI. Clone the f
     python scripts/scorecard.py
     python scripts/combine.py
     python scripts/analyze.py
+    python scripts/checks.py
 
 OSV, PyPI and Scorecard do not need a token. The scorecard script uses gh to check renamed repos, so you need to log in once with gh auth login.
 
