@@ -1,0 +1,6 @@
+project,package,line_in_lockfile
+aider,numpy,"numpy<2; python_version < ""3.11"""
+aider,numpy,"numpy>=2.3,<2.5; python_version >= ""3.11"""
+aider,scipy,"scipy<1.16; python_version < ""3.11"""
+aider,scipy,"scipy>=1.16.1,<1.18; python_version >= ""3.11"""
+aider,audioop-lts,"audioop-lts>=0.2.2; python_version >= ""3.13"""
